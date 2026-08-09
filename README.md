@@ -11,7 +11,7 @@ Construit par [Tol Product Lab](https://tolproductlab.com), studio d'ingénierie
 
 ## Le problème que ça résout
 
-Suivre l'actualité technique de plusieurs sources à la main coûte du temps et rate des signaux, surtout quand cette veille doit aussi nourrir une production de contenu régulière. tpl-scout automatise la lecture, le tri et la mise en forme, pour ne garder que la décision éditoriale : quel sujet mérite un article, et sous quel angle.
+Une ressource officielle publiée par une source qui fait autorité a une fenêtre de pertinence limitée pour être commentée en premier, avant d'être largement reprise ailleurs. Repérer ça à la main sur plusieurs sources vérifiées demande une vérification régulière que personne ne tient vraiment dans la durée. tpl-scout automatise la lecture, le tri et la mise en forme, pour transformer ce repérage en une simple option éditoriale : publier ou non, jamais une contrainte de veille manuelle.
 
 Ce système applique la même logique qu'un autre projet du Lab, [NovaFit](https://tolproductlab.com/project/novafit-assistant-rag-n8n) pour le RAG : construire un outil interne réel plutôt qu'une démo, et documenter honnêtement ce qui a été appris en le construisant.
 
@@ -76,8 +76,8 @@ Ce projet documente un système fonctionnel, pas une architecture finalisée à 
 
 ## Pour aller plus loin
 
-- Article complet sur la construction de ce système : à venir sur le blog de Tol Product Lab
-- Page projet dédiée avec résultats et apprentissages : à venir sur [tolproductlab.com/projects](https://tolproductlab.com/projects)
+- Article complet sur la construction de ce système : [Construire un agent de veille sectorielle en n8n](https://tolproductlab.com/blog/agent-veille-sectorielle-n8n-build)
+- Page projet dédiée avec résultats et apprentissages : [tpl-scout sur tolproductlab.com](https://tolproductlab.com/project/tpl-scout)
 - Projet lié sur le même principe (RAG plutôt que veille RSS) : [Build RAG NovaFit complet](https://tolproductlab.com/blog/build-rag-novafit-n8n-pinecone-gemini)
 - Sur la place de l'IA générative dans la recherche et pourquoi cette veille a du sens : [GEO : pourquoi ton entreprise doit apparaître dans les réponses de ChatGPT](https://tolproductlab.com/blog/geo-entreprise-reponses-chatgpt)
 - Sur l'automatisation de la prospection avec la même logique n8n : [Qualifier ses prospects sans y passer ses journées](https://tolproductlab.com/blog/machine-a-prospects)
